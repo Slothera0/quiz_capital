@@ -24,7 +24,7 @@ def main():
     total = len(world)
     
     for i in range(total):
-        print(f"{i}/{total} ", end="")
+        print(f"{i+1}/{total} ", end="")
         result, answer = ask_question(world)
         if result != False:
             good_answer.append(answer)
